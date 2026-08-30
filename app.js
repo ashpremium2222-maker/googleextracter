@@ -31,7 +31,7 @@
       return false;
     }
     const host = u.hostname.toLowerCase();
-    const shortLinkHosts = ['goo.gl', 'maps.app.goo.gl', 'g.page', 'app.goo.gl'];
+    const shortLinkHosts = ['goo.gl', 'maps.app.goo.gl', 'g.page', 'app.goo.gl', 'share.google', 'g.co'];
     if (shortLinkHosts.includes(host)) return true;
     if (host.includes('google.')) {
       return host.startsWith('maps.') || u.pathname.startsWith('/maps') || u.searchParams.has('cid');

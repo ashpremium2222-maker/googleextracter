@@ -55,7 +55,7 @@ function getBrowser() {
 }
 
 // ---- URL validation ------------------------------------------------------
-const SHORT_LINK_HOSTS = new Set(['goo.gl', 'maps.app.goo.gl', 'g.page', 'app.goo.gl']);
+const SHORT_LINK_HOSTS = new Set(['goo.gl', 'maps.app.goo.gl', 'g.page', 'app.goo.gl', 'share.google', 'g.co']);
 
 function isLikelyGoogleMapsUrl(rawUrl) {
   let u;
